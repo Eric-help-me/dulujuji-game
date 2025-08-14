@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>堵路狙击</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-board" id="game-board"></div>
+        <div class="game-info">
+            <h1>堵路狙击</h1>
+            <div id="turn-info">当前回合: 黑方</div>
+            <div id="step-info">第 0 步</div>
+            <div class="rules">
+                <h3>游戏规则:</h3>
+                <ul>
+                    <li>黑白双方各有1枚棋子</li>
+                    <li>按照'直一'走法，走棋无限次</li>
+                    <li>移动后，在棋盘上放置一个障碍</li>
+                    <li>任何时候，双方棋不得照面</li>
+                    <li>落败条件: 无法移动</li>
+                </ul>
+            </div>
+            <div id="status-info">游戏模式: 双人对战</div>
+            <div class="buttons">
+                <button id="ai-toggle">切换AI对战</button>
+                <button id="ai-color">切换AI颜色</button>
+                <button id="reset-game">重新开始</button>
+            </div>
+        </div>
+    </div>
+    <script src="game.js"></script>
+</body>
+</html>
