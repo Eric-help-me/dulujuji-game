@@ -1,0 +1,37 @@
+{
+  "candidate": "S12",
+  "baseline": "R72",
+  "selfplay_games": 176,
+  "selfplay_rows": 5830,
+  "status": "paused_no_consistent_strength_advantage",
+  "equal_visits": {
+    "budget": {
+      "visits": 24,
+      "seconds": null
+    },
+    "threads": 1,
+    "opening_policy": "baseline",
+    "opening_plies": 4,
+    "backend": "local Torch PT2",
+    "fast_features": true,
+    "games": 48,
+    "candidate_wins": 23,
+    "candidate_losses": 25,
+    "draws": 0
+  },
+  "equal_time": {
+    "budget": {
+      "visits": null,
+      "seconds": 0.035
+    },
+    "threads": 1,
+    "opening_policy": "baseline",
+    "opening_plies": 4,
+    "backend": "local Torch PT2",
+    "fast_features": true,
+    "games": 48,
+    "candidate_wins": 19,
+    "candidate_losses": 29,
+    "draws": 0
+  }
+}

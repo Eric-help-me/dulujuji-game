@@ -4,7 +4,7 @@
 
 ## Reach AI
 
-[训练引擎、源代码与实验说明](reach-ai/) · [R194 最佳推理模型](reach-ai/models/Reach-R194.bin.gz)
+[训练引擎、源代码与实验说明](reach-ai/) · [空间预测/注意力实验](reach-ai/experiments/spatial-attention/) · [R194 最佳推理模型](reach-ai/models/Reach-R194.bin.gz)
 
 基于开源 KataGomo 的 Dulujuji 分支，采用 MCTS、自博弈、PyTorch ResNet、可达区域辅助监督；将修改过的原始文件及训练、评测脚本公开，固定上游版本以便重建。
 
