@@ -1,0 +1,10 @@
+{
+  "round": 200,
+  "games": 53312,
+  "rows": 2757281,
+  "samples": 6330496,
+  "visits": 100,
+  "reference": 194,
+  "p0loss": 1.79884,
+  "vloss": 0.6752
+}

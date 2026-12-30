@@ -1,0 +1,9 @@
+/engine/
+/work/
+/live/
+/build-*/
+/STOP
+__pycache__/
+*.ckpt
+*.npz
+*.log
